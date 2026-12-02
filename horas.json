@@ -4,7 +4,7 @@
     "horas_mes": 18,
     "desde": "2026-10"
   },
-  "actualizado": "2026-12-02T15:15:37Z",
+  "actualizado": "2026-12-02T15:23:46Z",
   "entradas": [
     {
       "id": "5da94b18-202610051121",
@@ -452,6 +452,17 @@
       "sesion": "e5bfc371",
       "registrado_en": "2026-12-02T15:15:37Z",
       "ajuste_manual": true
+    },
+    {
+      "id": "extra-202612021508",
+      "origen": "fuera del chat",
+      "trabajo": "BENATIVE",
+      "descripcion": "Anoté la primera venta de Be Native que llegó recomendada por el chat de Meta y corregí una nota técnica del banner de descuento.",
+      "fecha": "2026-12-02",
+      "inicio": "2026-12-02T15:08:00Z",
+      "fin": "2026-12-02T15:23:00Z",
+      "minutos": 15,
+      "registrado_en": "2026-12-02T15:23:46Z"
     }
   ]
 }
