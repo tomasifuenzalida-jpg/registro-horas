@@ -4,7 +4,7 @@
     "horas_mes": 18,
     "desde": "2026-10"
   },
-  "actualizado": "2026-11-17T18:29:25Z",
+  "actualizado": "2026-12-02T15:15:37Z",
   "entradas": [
     {
       "id": "5da94b18-202610051121",
@@ -438,6 +438,19 @@
       "minutos": 84,
       "sesion": "40864d2a",
       "registrado_en": "2026-11-17T18:29:25Z",
+      "ajuste_manual": true
+    },
+    {
+      "id": "e5bfc371-202612021513",
+      "origen": "chat",
+      "trabajo": "BENATIVE",
+      "descripcion": "Medí la web de Be Native en velocidad, buscadores e IA y arreglé lo que salió: la portada carga más rápido, el pie ya no tiene enlaces rotos y Google lee mejor productos y artículos.",
+      "fecha": "2026-11-17",
+      "inicio": "2026-11-17T18:48:36Z",
+      "fin": "2026-12-02T15:13:21Z",
+      "minutos": 98,
+      "sesion": "e5bfc371",
+      "registrado_en": "2026-12-02T15:15:37Z",
       "ajuste_manual": true
     }
   ]
